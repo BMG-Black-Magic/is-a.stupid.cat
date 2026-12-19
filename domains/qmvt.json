@@ -1,0 +1,10 @@
+{
+    "owner": {
+        "username": "BMG-Black-Magic",
+        "email": "dev@qmvt.bot.cd",
+        "repo": "https://github.com/BMG-Black-Magic/Dirty-Honey"
+    },
+    "records": {
+        "NS": ["a.ns.fs5.net", "b.ns.fs5.net"]
+    }
+}
